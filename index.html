@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PRINTHUB TEES</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="brand">Print<span>Hub</span> Tees</div>
+    <nav class="nav">
+      <a href="#shop">Shop</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-text">
+      <h1>Custom T-Shirts, Made for You</h1>
+      <p>Unique designs, premium quality, and fast printing service.</p>
+      <a href="#shop" class="btn">Shop Now</a>
+    </div>
+  </section>
+
+  <!-- Shop Section -->
+  <section id="shop" class="section">
+    <h2>Our Collection</h2>
+    <div class="gallery">
+      <div class="product">
+        <img src="WhatsApp Image 2025-09-06 at 01.02.42_2dd6429a.jpg" alt="Shirt Design 1">
+        <h3>Classic Logo Tee</h3>
+        <p>GH₵140</p>
+      </div>
+      <div class="product">
+        <img src="WhatsApp Image 2025-09-06 at 01.04.00_69fe28d2.jpg" alt="Shirt Design 2">
+        <h3>Streetwear Vibes</h3>
+        <p>GH₵160</p>
+      </div>
+      <div class="product">
+        <img src="WhatsApp Image 2025-09-06 at 01.12.15_0c7d9411.jpg" alt="Shirt Design 3">
+        <h3>Plain Tee</h3>
+        <p>GH₵100</p>
+      </div>
+       <div class="product">
+        <img src="WhatsApp Image 2025-09-06 at 01.14.50_17665069.jpg" alt="Shirt Design 2">
+        <h3>Armless Tee</h3>
+        <p>GH₵140</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="section">
+    <h2>About Us</h2>
+    <p>At PrintHub Tees, we believe in making fashion personal. We design and print high-quality T-shirts that let you express yourself, whether for everyday wear, events, or bulk orders.</p>
+  </section>
+
+  <!-- Contact / Order Section -->
+  <section id="contact" class="section">
+    <h2>Order or Contact Us</h2>
+
+    <div class="contact-wrapper">
+      <!-- Contact Info -->
+      <div class="contact-info">
+        <p><strong>📍 Location:</strong> Koforidua</p>
+        <p><strong>📞 WhatsApp Contacts:</strong> 
+          <a href="https://wa.me/233256910304" target="_blank">0256910304</a> / 
+          <a href="https://wa.me/233555467797" target="_blank">0555467797</a>
+        </p>
+        <p><strong>📧 Email:</strong> 
+          <a href="mailto:princenartey30@gmail.com">princenartey30@gmail.com</a>
+        </p>
+        <p><strong>🕒 Hours:</strong> Mon–Sat, 8am – 7pm</p>
+      </div>
+
+      <!-- Contact Form -->
+      <form class="contact-form" action="https://formspree.io/f/mpwjovlk" method="POST">
+      <input type="text" name="name" placeholder="Your Name" required>
+      <input type="email" name="email" placeholder="Your Email" required>
+      <input type="tel" name="phone" placeholder="Your Contact (e.g., 055XXXXXXX)" pattern="[0-9]{10}" required>
+        <!-- Product Dropdown -->
+        <select name="product" required>
+          <option value="" disabled selected>Select a Product</option>
+          <option value="Classic Logo Tee">Classic Logo Tee – GH₵140</option>
+          <option value="Streetwear Vibes">Streetwear Vibes – GH₵160</option>
+          <option value="Minimalist Style">Heavy Plain Tee – GH₵100</option>
+          <option value="Polo Branded Tee">Armless Shirt – GH₵140</option>
+          <option value="Custom Design">Custom Design (Send via WhatsApp)</option>
+        </select>
+
+        <textarea name="message" placeholder="Extra details (size, color, quantity, etc.)" rows="5" required></textarea>
+        <button type="submit" class="btn">Send Order</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Floating WhatsApp Button -->
+  <a href="https://wa.me/233256910304?text=Hi%20I%20want%20to%20order%20a%20T-shirt" 
+     target="_blank" class="whatsapp-float">
+    <img src="WhatsApp Image 2025-09-06 at 02.09.09_e74b42d9.jpg" alt="WhatsApp">
+  </a>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <p>&copy; 2025 PrintHub Tees. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
